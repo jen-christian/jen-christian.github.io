@@ -3,9 +3,9 @@ const myImage = document.querySelector("img");
 myImage.addEventListener("click", () => {
   const mySrc = myImage.getAttribute("src");
   if (mySrc === "images/german-shepherd-dog-adult.jpeg") {
-    myImage.setAttribute("src", "images/german-shepherd-puppy");
+    myImage.setAttribute("src", "images/german-shepherd-puppy.jpeg");
   } else {
-    myImage.setAttribute("src", "images/german-shepherd-shepherd-puppy");
+    myImage.setAttribute("src", "images/german-shepherd-dog-adult.jpeg");
   }
 });
 let myButton = document.querySelector("button");
